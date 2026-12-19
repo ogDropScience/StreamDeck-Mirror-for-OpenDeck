@@ -30,6 +30,12 @@ A minimal-patch fork of [OpenDeck](https://github.com/nekename/opendeck) that is
 
 All fork features are encapsulated in new files (`src-tauri/src/fork_ext.rs`, `fork/static/*`, `fork/tauri.updater.conf.json`, and `.github/workflows/*`) with minimal hook edits limited to `src-tauri/Cargo.toml`, `src-tauri/src/main.rs`, and `src-tauri/src/elgato.rs` to keep upstream rebases clean.
 
+## AI Usage Disclaimer
+
+Portions of this fork's extension code, static frontend assets, GitHub Actions workflows, and documentation—specifically the custom fork overlay (`src-tauri/src/fork_ext.rs`, `fork/static/*`, `fork/tauri.updater.conf.json`, and `.github/workflows/*`)—were authored with the assistance of generative AI tools.
+
+While security hardening controls, bounded resource limits, and build/signing separation were incorporated into the design, AI-assisted code may contain logic defects, upstream API mismatches, or unverified edge cases. Maintainers and users should review the source code, audit security-sensitive paths (including loopback HTTP/WebSocket handlers, token validation, and CI signing workflows), and verify builds before deploying or distributing releases. Upstream OpenDeck source code remains the work of its respective authors and contributors.
+
 ## License
 
 Inherits upstream OpenDeck's GPL-3.0 license terms.
